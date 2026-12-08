@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Blinkit official identity: Yellow #F8CB45, Green #0C831F/#54B226,
+   Olive #2E5A1C, Orange #E87A24, Charcoal #1F1F1F on a light canvas. */
+:root {
+  --ink: #1f1f1f;
+  --muted: #6b6b66;
+  --surface: #ffffff;
+  --surface-alt: #f5f5f5;
+  --line: #e5e7eb;
+  --accent: #0c831f;
+  --yellow: #f8cb45;
+  --yellow-soft: #fde68a;
+  --green: #0c831f;
+  --green-light: #54b226;
+  --olive: #2e5a1c;
+  --orange: #e87a24;
+}
+
+html,
+body {
+  background: var(--surface-alt);
+  color: var(--ink);
+  font-feature-settings: "tnum";
+}
+
+@layer utilities {
+  .card {
+    @apply rounded-xl border border-line bg-surface p-4 shadow-sm;
+  }
+}

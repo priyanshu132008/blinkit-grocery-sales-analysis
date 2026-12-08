@@ -1,0 +1,8 @@
+.env*
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+dashboard/node_modules/
+dashboard/.next/
+.DS_Store

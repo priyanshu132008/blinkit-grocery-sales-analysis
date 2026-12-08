@@ -1,0 +1,86 @@
+{
+  "raw_audit": {
+    "shape": {
+      "rows": 8523,
+      "columns": 12,
+      "sheet": "BlinkIT Grocery Data"
+    },
+    "missing_values": {
+      "Item Weight": {
+        "count": 1463,
+        "pct_of_rows": 17.17,
+        "by_outlet": {
+          "OUT027": 935,
+          "OUT019": 528
+        }
+      },
+      "total_nulls_by_column": {
+        "Item Weight": 1463
+      }
+    },
+    "duplicates": {
+      "exact_duplicate_rows": 0,
+      "duplicate_item_outlet_pairs": 0
+    },
+    "zero_visibility": {
+      "count": 526,
+      "pct_of_rows": 6.17,
+      "visibility_max": 0.328390948
+    },
+    "sales_range": {
+      "min": 31.29,
+      "max": 266.8884
+    },
+    "item_fat_content_raw": {
+      "unique_values": [
+        "LF",
+        "Low Fat",
+        "Regular",
+        "low fat",
+        "reg"
+      ],
+      "value_counts": {
+        "Low Fat": 5089,
+        "Regular": 2889,
+        "LF": 316,
+        "reg": 117,
+        "low fat": 112
+      }
+    },
+    "weight_imputation_basis": "SKU-level mean (Item Identifier), fallback Item Type mean",
+    "visibility_imputation_basis": "SKU-level non-zero mean, fallback Item Type non-zero mean"
+  },
+  "cleaned_metrics": {
+    "rows": 8523,
+    "total_sales": 1201681.49,
+    "avg_sales": 140.99,
+    "imputed_weight_rows": 1463,
+    "imputed_visibility_rows": 526,
+    "fat_clean_counts": {
+      "Low Fat": 5517,
+      "Regular": 3006
+    },
+    "fat_strict_counts": {
+      "Low Fat": 3918,
+      "Regular": 3006,
+      "Non-Edible": 1599
+    },
+    "super_category_counts": {
+      "Food": 6125,
+      "Non-Consumable": 1599,
+      "Drinks": 799
+    },
+    "outlet_modal_sizes": {
+      "OUT010": "Medium",
+      "OUT013": "High",
+      "OUT017": "Small",
+      "OUT018": "Medium",
+      "OUT019": "Small",
+      "OUT027": "Medium",
+      "OUT035": "Small",
+      "OUT045": "Medium",
+      "OUT046": "Small",
+      "OUT049": "Medium"
+    }
+  }
+}

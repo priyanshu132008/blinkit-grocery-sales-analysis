@@ -1,0 +1,1460 @@
+{
+  "headline_kpis": {
+    "total_sales": 1201681.49,
+    "avg_sales_per_listing": 140.99,
+    "median_sales": 143.01,
+    "min_sales": 31.29,
+    "max_sales": 266.89,
+    "std_sales": 62.28,
+    "total_listings": 8523,
+    "unique_skus": 1559,
+    "categories": 16,
+    "active_outlets": 10,
+    "avg_customer_rating": 3.97,
+    "median_rating": 4.0
+  },
+  "product_portfolio": {
+    "by_super_category": [
+      {
+        "Item_Super_Category": "Drinks",
+        "listings": 799,
+        "unique_skus": 145,
+        "total_sales": 104650.23,
+        "avg_sales": 130.98,
+        "median_sales": 143.34,
+        "avg_rating": 3.93,
+        "sales_share_pct": 8.71
+      },
+      {
+        "Item_Super_Category": "Food",
+        "listings": 6125,
+        "unique_skus": 1119,
+        "total_sales": 870577.01,
+        "avg_sales": 142.14,
+        "median_sales": 142.88,
+        "avg_rating": 3.96,
+        "sales_share_pct": 72.45
+      },
+      {
+        "Item_Super_Category": "Non-Consumable",
+        "listings": 1599,
+        "unique_skus": 295,
+        "total_sales": 226454.26,
+        "avg_sales": 141.62,
+        "median_sales": 142.95,
+        "avg_rating": 3.99,
+        "sales_share_pct": 18.84
+      }
+    ],
+    "by_fat_clean": [
+      {
+        "Item_Fat_Clean": "Low Fat",
+        "listings": 5517,
+        "unique_skus": 1008,
+        "total_sales": 776319.69,
+        "avg_sales": 140.71,
+        "median_sales": 142.08,
+        "avg_rating": 3.97,
+        "sales_share_pct": 64.6
+      },
+      {
+        "Item_Fat_Clean": "Regular",
+        "listings": 3006,
+        "unique_skus": 551,
+        "total_sales": 425361.8,
+        "avg_sales": 141.5,
+        "median_sales": 144.04,
+        "avg_rating": 3.97,
+        "sales_share_pct": 35.4
+      }
+    ],
+    "by_fat_strict": [
+      {
+        "Item_Fat_Strict": "Low Fat",
+        "listings": 3918,
+        "unique_skus": 713,
+        "total_sales": 549865.43,
+        "avg_sales": 140.34,
+        "median_sales": 141.82,
+        "avg_rating": 3.96,
+        "sales_share_pct": 45.76
+      },
+      {
+        "Item_Fat_Strict": "Non-Edible",
+        "listings": 1599,
+        "unique_skus": 295,
+        "total_sales": 226454.26,
+        "avg_sales": 141.62,
+        "median_sales": 142.95,
+        "avg_rating": 3.99,
+        "sales_share_pct": 18.84
+      },
+      {
+        "Item_Fat_Strict": "Regular",
+        "listings": 3006,
+        "unique_skus": 551,
+        "total_sales": 425361.8,
+        "avg_sales": 141.5,
+        "median_sales": 144.04,
+        "avg_rating": 3.97,
+        "sales_share_pct": 35.4
+      }
+    ],
+    "by_item_type": [
+      {
+        "Item Type": "Baking Goods",
+        "listings": 648,
+        "unique_skus": 119,
+        "total_sales": 81894.74,
+        "avg_sales": 126.38,
+        "median_sales": 112.35,
+        "avg_rating": 3.98,
+        "sales_share_pct": 6.82
+      },
+      {
+        "Item Type": "Breads",
+        "listings": 251,
+        "unique_skus": 45,
+        "total_sales": 35379.12,
+        "avg_sales": 140.95,
+        "median_sales": 129.13,
+        "avg_rating": 3.88,
+        "sales_share_pct": 2.94
+      },
+      {
+        "Item Type": "Breakfast",
+        "listings": 110,
+        "unique_skus": 20,
+        "total_sales": 15596.7,
+        "avg_sales": 141.79,
+        "median_sales": 155.36,
+        "avg_rating": 3.93,
+        "sales_share_pct": 1.3
+      },
+      {
+        "Item Type": "Canned",
+        "listings": 649,
+        "unique_skus": 120,
+        "total_sales": 90706.73,
+        "avg_sales": 139.76,
+        "median_sales": 140.15,
+        "avg_rating": 3.99,
+        "sales_share_pct": 7.55
+      },
+      {
+        "Item Type": "Dairy",
+        "listings": 682,
+        "unique_skus": 125,
+        "total_sales": 101276.46,
+        "avg_sales": 148.5,
+        "median_sales": 147.54,
+        "avg_rating": 3.97,
+        "sales_share_pct": 8.43
+      },
+      {
+        "Item Type": "Frozen Foods",
+        "listings": 856,
+        "unique_skus": 155,
+        "total_sales": 118558.88,
+        "avg_sales": 138.5,
+        "median_sales": 128.65,
+        "avg_rating": 3.97,
+        "sales_share_pct": 9.87
+      },
+      {
+        "Item Type": "Fruits and Vegetables",
+        "listings": 1232,
+        "unique_skus": 220,
+        "total_sales": 178124.08,
+        "avg_sales": 144.58,
+        "median_sales": 145.54,
+        "avg_rating": 3.96,
+        "sales_share_pct": 14.82
+      },
+      {
+        "Item Type": "Hard Drinks",
+        "listings": 214,
+        "unique_skus": 40,
+        "total_sales": 29334.68,
+        "avg_sales": 137.08,
+        "median_sales": 144.94,
+        "avg_rating": 3.91,
+        "sales_share_pct": 2.44
+      },
+      {
+        "Item Type": "Health and Hygiene",
+        "listings": 520,
+        "unique_skus": 95,
+        "total_sales": 68025.84,
+        "avg_sales": 130.82,
+        "median_sales": 128.03,
+        "avg_rating": 3.99,
+        "sales_share_pct": 5.66
+      },
+      {
+        "Item Type": "Household",
+        "listings": 910,
+        "unique_skus": 170,
+        "total_sales": 135976.53,
+        "avg_sales": 149.42,
+        "median_sales": 153.32,
+        "avg_rating": 4.0,
+        "sales_share_pct": 11.32
+      },
+      {
+        "Item Type": "Meat",
+        "listings": 425,
+        "unique_skus": 80,
+        "total_sales": 59449.86,
+        "avg_sales": 139.88,
+        "median_sales": 146.57,
+        "avg_rating": 4.02,
+        "sales_share_pct": 4.95
+      },
+      {
+        "Item Type": "Others",
+        "listings": 169,
+        "unique_skus": 30,
+        "total_sales": 22451.89,
+        "avg_sales": 132.85,
+        "median_sales": 130.93,
+        "avg_rating": 3.95,
+        "sales_share_pct": 1.87
+      },
+      {
+        "Item Type": "Seafood",
+        "listings": 64,
+        "unique_skus": 10,
+        "total_sales": 9077.87,
+        "avg_sales": 141.84,
+        "median_sales": 158.56,
+        "avg_rating": 3.96,
+        "sales_share_pct": 0.76
+      },
+      {
+        "Item Type": "Snack Foods",
+        "listings": 1200,
+        "unique_skus": 220,
+        "total_sales": 175433.92,
+        "avg_sales": 146.19,
+        "median_sales": 146.67,
+        "avg_rating": 3.95,
+        "sales_share_pct": 14.6
+      },
+      {
+        "Item Type": "Soft Drinks",
+        "listings": 445,
+        "unique_skus": 80,
+        "total_sales": 58514.17,
+        "avg_sales": 131.49,
+        "median_sales": 144.01,
+        "avg_rating": 3.92,
+        "sales_share_pct": 4.87
+      },
+      {
+        "Item Type": "Starchy Foods",
+        "listings": 148,
+        "unique_skus": 30,
+        "total_sales": 21880.03,
+        "avg_sales": 147.84,
+        "median_sales": 166.93,
+        "avg_rating": 3.92,
+        "sales_share_pct": 1.82
+      }
+    ]
+  },
+  "outlet_footprint": {
+    "stores": [
+      {
+        "Outlet Identifier": "OUT035",
+        "Outlet Type": "Supermarket Type1",
+        "Outlet Location Type": "Tier 2",
+        "listings": 930,
+        "unique_skus": 930,
+        "total_sales": 133103.91,
+        "avg_sales": 143.12,
+        "median_sales": 145.98,
+        "avg_rating": 3.94,
+        "sales_share_pct": 11.08,
+        "outlet_size_modal": "Small",
+        "establishment_year": 2017,
+        "outlet_age_2026": 9
+      },
+      {
+        "Outlet Identifier": "OUT046",
+        "Outlet Type": "Supermarket Type1",
+        "Outlet Location Type": "Tier 1",
+        "listings": 930,
+        "unique_skus": 930,
+        "total_sales": 132113.37,
+        "avg_sales": 142.06,
+        "median_sales": 143.65,
+        "avg_rating": 3.96,
+        "sales_share_pct": 10.99,
+        "outlet_size_modal": "Small",
+        "establishment_year": 2016,
+        "outlet_age_2026": 10
+      },
+      {
+        "Outlet Identifier": "OUT013",
+        "Outlet Type": "Supermarket Type1",
+        "Outlet Location Type": "Tier 3",
+        "listings": 932,
+        "unique_skus": 932,
+        "total_sales": 131809.02,
+        "avg_sales": 141.43,
+        "median_sales": 142.05,
+        "avg_rating": 3.95,
+        "sales_share_pct": 10.97,
+        "outlet_size_modal": "High",
+        "establishment_year": 2014,
+        "outlet_age_2026": 12
+      },
+      {
+        "Outlet Identifier": "OUT018",
+        "Outlet Type": "Supermarket Type2",
+        "Outlet Location Type": "Tier 3",
+        "listings": 928,
+        "unique_skus": 928,
+        "total_sales": 131477.78,
+        "avg_sales": 141.68,
+        "median_sales": 140.57,
+        "avg_rating": 3.97,
+        "sales_share_pct": 10.94,
+        "outlet_size_modal": "Medium",
+        "establishment_year": 2022,
+        "outlet_age_2026": 4
+      },
+      {
+        "Outlet Identifier": "OUT045",
+        "Outlet Type": "Supermarket Type1",
+        "Outlet Location Type": "Tier 2",
+        "listings": 929,
+        "unique_skus": 929,
+        "total_sales": 130942.78,
+        "avg_sales": 140.95,
+        "median_sales": 142.28,
+        "avg_rating": 3.96,
+        "sales_share_pct": 10.9,
+        "outlet_size_modal": "Medium",
+        "establishment_year": 2015,
+        "outlet_age_2026": 11
+      },
+      {
+        "Outlet Identifier": "OUT027",
+        "Outlet Type": "Supermarket Type3",
+        "Outlet Location Type": "Tier 3",
+        "listings": 935,
+        "unique_skus": 935,
+        "total_sales": 130714.67,
+        "avg_sales": 139.8,
+        "median_sales": 143.72,
+        "avg_rating": 3.95,
+        "sales_share_pct": 10.88,
+        "outlet_size_modal": "Medium",
+        "establishment_year": 2018,
+        "outlet_age_2026": 8
+      },
+      {
+        "Outlet Identifier": "OUT049",
+        "Outlet Type": "Supermarket Type1",
+        "Outlet Location Type": "Tier 1",
+        "listings": 930,
+        "unique_skus": 930,
+        "total_sales": 130476.86,
+        "avg_sales": 140.3,
+        "median_sales": 141.82,
+        "avg_rating": 3.99,
+        "sales_share_pct": 10.86,
+        "outlet_size_modal": "Medium",
+        "establishment_year": 2012,
+        "outlet_age_2026": 14
+      },
+      {
+        "Outlet Identifier": "OUT017",
+        "Outlet Type": "Supermarket Type1",
+        "Outlet Location Type": "Tier 2",
+        "listings": 926,
+        "unique_skus": 926,
+        "total_sales": 129103.96,
+        "avg_sales": 139.42,
+        "median_sales": 140.87,
+        "avg_rating": 3.98,
+        "sales_share_pct": 10.74,
+        "outlet_size_modal": "Small",
+        "establishment_year": 2020,
+        "outlet_age_2026": 6
+      },
+      {
+        "Outlet Identifier": "OUT010",
+        "Outlet Type": "Grocery Store",
+        "Outlet Location Type": "Tier 3",
+        "listings": 555,
+        "unique_skus": 555,
+        "total_sales": 78131.57,
+        "avg_sales": 140.78,
+        "median_sales": 143.91,
+        "avg_rating": 3.98,
+        "sales_share_pct": 6.5,
+        "outlet_size_modal": "Medium",
+        "establishment_year": 2011,
+        "outlet_age_2026": 15
+      },
+      {
+        "Outlet Identifier": "OUT019",
+        "Outlet Type": "Grocery Store",
+        "Outlet Location Type": "Tier 1",
+        "listings": 528,
+        "unique_skus": 528,
+        "total_sales": 73807.58,
+        "avg_sales": 139.79,
+        "median_sales": 144.06,
+        "avg_rating": 4.0,
+        "sales_share_pct": 6.14,
+        "outlet_size_modal": "Small",
+        "establishment_year": 2018,
+        "outlet_age_2026": 8
+      }
+    ],
+    "by_outlet_type": [
+      {
+        "Outlet Type": "Grocery Store",
+        "listings": 1083,
+        "unique_skus": 901,
+        "total_sales": 151939.15,
+        "avg_sales": 140.29,
+        "median_sales": 143.91,
+        "avg_rating": 3.99,
+        "sales_share_pct": 12.64
+      },
+      {
+        "Outlet Type": "Supermarket Type1",
+        "listings": 5577,
+        "unique_skus": 1550,
+        "total_sales": 787549.89,
+        "avg_sales": 141.21,
+        "median_sales": 143.12,
+        "avg_rating": 3.96,
+        "sales_share_pct": 65.54
+      },
+      {
+        "Outlet Type": "Supermarket Type2",
+        "listings": 928,
+        "unique_skus": 928,
+        "total_sales": 131477.78,
+        "avg_sales": 141.68,
+        "median_sales": 140.57,
+        "avg_rating": 3.97,
+        "sales_share_pct": 10.94
+      },
+      {
+        "Outlet Type": "Supermarket Type3",
+        "listings": 935,
+        "unique_skus": 935,
+        "total_sales": 130714.67,
+        "avg_sales": 139.8,
+        "median_sales": 143.72,
+        "avg_rating": 3.95,
+        "sales_share_pct": 10.88
+      }
+    ],
+    "by_location_tier": [
+      {
+        "Outlet Location Type": "Tier 1",
+        "listings": 2388,
+        "unique_skus": 1403,
+        "total_sales": 336397.81,
+        "avg_sales": 140.87,
+        "median_sales": 143.26,
+        "avg_rating": 3.98,
+        "sales_share_pct": 27.99
+      },
+      {
+        "Outlet Location Type": "Tier 2",
+        "listings": 2785,
+        "unique_skus": 1454,
+        "total_sales": 393150.65,
+        "avg_sales": 141.17,
+        "median_sales": 143.28,
+        "avg_rating": 3.96,
+        "sales_share_pct": 32.72
+      },
+      {
+        "Outlet Location Type": "Tier 3",
+        "listings": 3350,
+        "unique_skus": 1500,
+        "total_sales": 472133.03,
+        "avg_sales": 140.94,
+        "median_sales": 142.25,
+        "avg_rating": 3.96,
+        "sales_share_pct": 39.29
+      }
+    ],
+    "by_outlet_size_modal": [
+      {
+        "Outlet_Modal_Size": "High",
+        "listings": 932,
+        "unique_skus": 932,
+        "total_sales": 131809.02,
+        "avg_sales": 141.43,
+        "median_sales": 142.05,
+        "avg_rating": 3.95,
+        "sales_share_pct": 10.97
+      },
+      {
+        "Outlet_Modal_Size": "Medium",
+        "listings": 4277,
+        "unique_skus": 1535,
+        "total_sales": 601743.66,
+        "avg_sales": 140.69,
+        "median_sales": 142.25,
+        "avg_rating": 3.97,
+        "sales_share_pct": 50.08
+      },
+      {
+        "Outlet_Modal_Size": "Small",
+        "listings": 3314,
+        "unique_skus": 1489,
+        "total_sales": 468128.82,
+        "avg_sales": 141.26,
+        "median_sales": 143.5,
+        "avg_rating": 3.97,
+        "sales_share_pct": 38.96
+      }
+    ],
+    "by_establishment_year": [
+      {
+        "Outlet Establishment Year": 2011,
+        "listings": 555,
+        "unique_skus": 555,
+        "total_sales": 78131.57,
+        "avg_sales": 140.78,
+        "median_sales": 143.91,
+        "avg_rating": 3.98,
+        "sales_share_pct": 6.5
+      },
+      {
+        "Outlet Establishment Year": 2012,
+        "listings": 930,
+        "unique_skus": 930,
+        "total_sales": 130476.86,
+        "avg_sales": 140.3,
+        "median_sales": 141.82,
+        "avg_rating": 3.99,
+        "sales_share_pct": 10.86
+      },
+      {
+        "Outlet Establishment Year": 2014,
+        "listings": 932,
+        "unique_skus": 932,
+        "total_sales": 131809.02,
+        "avg_sales": 141.43,
+        "median_sales": 142.05,
+        "avg_rating": 3.95,
+        "sales_share_pct": 10.97
+      },
+      {
+        "Outlet Establishment Year": 2015,
+        "listings": 929,
+        "unique_skus": 929,
+        "total_sales": 130942.78,
+        "avg_sales": 140.95,
+        "median_sales": 142.28,
+        "avg_rating": 3.96,
+        "sales_share_pct": 10.9
+      },
+      {
+        "Outlet Establishment Year": 2016,
+        "listings": 930,
+        "unique_skus": 930,
+        "total_sales": 132113.37,
+        "avg_sales": 142.06,
+        "median_sales": 143.65,
+        "avg_rating": 3.96,
+        "sales_share_pct": 10.99
+      },
+      {
+        "Outlet Establishment Year": 2017,
+        "listings": 930,
+        "unique_skus": 930,
+        "total_sales": 133103.91,
+        "avg_sales": 143.12,
+        "median_sales": 145.98,
+        "avg_rating": 3.94,
+        "sales_share_pct": 11.08
+      },
+      {
+        "Outlet Establishment Year": 2018,
+        "listings": 1463,
+        "unique_skus": 1142,
+        "total_sales": 204522.26,
+        "avg_sales": 139.8,
+        "median_sales": 143.78,
+        "avg_rating": 3.97,
+        "sales_share_pct": 17.02
+      },
+      {
+        "Outlet Establishment Year": 2020,
+        "listings": 926,
+        "unique_skus": 926,
+        "total_sales": 129103.96,
+        "avg_sales": 139.42,
+        "median_sales": 140.87,
+        "avg_rating": 3.98,
+        "sales_share_pct": 10.74
+      },
+      {
+        "Outlet Establishment Year": 2022,
+        "listings": 928,
+        "unique_skus": 928,
+        "total_sales": 131477.78,
+        "avg_sales": 141.68,
+        "median_sales": 140.57,
+        "avg_rating": 3.97,
+        "sales_share_pct": 10.94
+      }
+    ],
+    "note": "Outlet Size has mixed tags within OUT010/OUT017/OUT045; all store aggregates group strictly by Outlet Identifier and use the modal size."
+  },
+  "ratings": {
+    "overall_avg": 3.97,
+    "rating_distribution": {
+      "1.0": 114,
+      "1.2": 1,
+      "1.3": 2,
+      "1.4": 1,
+      "1.5": 11,
+      "1.7": 8,
+      "1.8": 5,
+      "1.9": 2,
+      "2.0": 74,
+      "2.1": 4,
+      "2.2": 9,
+      "2.3": 26,
+      "2.4": 11,
+      "2.5": 48,
+      "2.6": 14,
+      "2.7": 21,
+      "2.8": 49,
+      "2.9": 24,
+      "3.0": 193,
+      "3.1": 49,
+      "3.2": 55,
+      "3.3": 121,
+      "3.4": 83,
+      "3.5": 171,
+      "3.6": 150,
+      "3.7": 211,
+      "3.8": 253,
+      "3.9": 302,
+      "4.0": 3339,
+      "4.1": 524,
+      "4.2": 673,
+      "4.3": 694,
+      "4.4": 340,
+      "4.5": 256,
+      "4.6": 102,
+      "4.7": 79,
+      "4.8": 62,
+      "4.9": 15,
+      "5.0": 427
+    },
+    "by_item_type": [
+      {
+        "Item Type": "Meat",
+        "listings": 425,
+        "unique_skus": 80,
+        "total_sales": 59449.86,
+        "avg_sales": 139.88,
+        "median_sales": 146.57,
+        "avg_rating": 4.02,
+        "sales_share_pct": 4.95
+      },
+      {
+        "Item Type": "Household",
+        "listings": 910,
+        "unique_skus": 170,
+        "total_sales": 135976.53,
+        "avg_sales": 149.42,
+        "median_sales": 153.32,
+        "avg_rating": 4.0,
+        "sales_share_pct": 11.32
+      },
+      {
+        "Item Type": "Canned",
+        "listings": 649,
+        "unique_skus": 120,
+        "total_sales": 90706.73,
+        "avg_sales": 139.76,
+        "median_sales": 140.15,
+        "avg_rating": 3.99,
+        "sales_share_pct": 7.55
+      },
+      {
+        "Item Type": "Health and Hygiene",
+        "listings": 520,
+        "unique_skus": 95,
+        "total_sales": 68025.84,
+        "avg_sales": 130.82,
+        "median_sales": 128.03,
+        "avg_rating": 3.99,
+        "sales_share_pct": 5.66
+      },
+      {
+        "Item Type": "Baking Goods",
+        "listings": 648,
+        "unique_skus": 119,
+        "total_sales": 81894.74,
+        "avg_sales": 126.38,
+        "median_sales": 112.35,
+        "avg_rating": 3.98,
+        "sales_share_pct": 6.82
+      },
+      {
+        "Item Type": "Dairy",
+        "listings": 682,
+        "unique_skus": 125,
+        "total_sales": 101276.46,
+        "avg_sales": 148.5,
+        "median_sales": 147.54,
+        "avg_rating": 3.97,
+        "sales_share_pct": 8.43
+      },
+      {
+        "Item Type": "Frozen Foods",
+        "listings": 856,
+        "unique_skus": 155,
+        "total_sales": 118558.88,
+        "avg_sales": 138.5,
+        "median_sales": 128.65,
+        "avg_rating": 3.97,
+        "sales_share_pct": 9.87
+      },
+      {
+        "Item Type": "Fruits and Vegetables",
+        "listings": 1232,
+        "unique_skus": 220,
+        "total_sales": 178124.08,
+        "avg_sales": 144.58,
+        "median_sales": 145.54,
+        "avg_rating": 3.96,
+        "sales_share_pct": 14.82
+      },
+      {
+        "Item Type": "Seafood",
+        "listings": 64,
+        "unique_skus": 10,
+        "total_sales": 9077.87,
+        "avg_sales": 141.84,
+        "median_sales": 158.56,
+        "avg_rating": 3.96,
+        "sales_share_pct": 0.76
+      },
+      {
+        "Item Type": "Others",
+        "listings": 169,
+        "unique_skus": 30,
+        "total_sales": 22451.89,
+        "avg_sales": 132.85,
+        "median_sales": 130.93,
+        "avg_rating": 3.95,
+        "sales_share_pct": 1.87
+      },
+      {
+        "Item Type": "Snack Foods",
+        "listings": 1200,
+        "unique_skus": 220,
+        "total_sales": 175433.92,
+        "avg_sales": 146.19,
+        "median_sales": 146.67,
+        "avg_rating": 3.95,
+        "sales_share_pct": 14.6
+      },
+      {
+        "Item Type": "Breakfast",
+        "listings": 110,
+        "unique_skus": 20,
+        "total_sales": 15596.7,
+        "avg_sales": 141.79,
+        "median_sales": 155.36,
+        "avg_rating": 3.93,
+        "sales_share_pct": 1.3
+      },
+      {
+        "Item Type": "Soft Drinks",
+        "listings": 445,
+        "unique_skus": 80,
+        "total_sales": 58514.17,
+        "avg_sales": 131.49,
+        "median_sales": 144.01,
+        "avg_rating": 3.92,
+        "sales_share_pct": 4.87
+      },
+      {
+        "Item Type": "Starchy Foods",
+        "listings": 148,
+        "unique_skus": 30,
+        "total_sales": 21880.03,
+        "avg_sales": 147.84,
+        "median_sales": 166.93,
+        "avg_rating": 3.92,
+        "sales_share_pct": 1.82
+      },
+      {
+        "Item Type": "Hard Drinks",
+        "listings": 214,
+        "unique_skus": 40,
+        "total_sales": 29334.68,
+        "avg_sales": 137.08,
+        "median_sales": 144.94,
+        "avg_rating": 3.91,
+        "sales_share_pct": 2.44
+      },
+      {
+        "Item Type": "Breads",
+        "listings": 251,
+        "unique_skus": 45,
+        "total_sales": 35379.12,
+        "avg_sales": 140.95,
+        "median_sales": 129.13,
+        "avg_rating": 3.88,
+        "sales_share_pct": 2.94
+      }
+    ],
+    "by_outlet": [
+      {
+        "Outlet Identifier": "OUT019",
+        "listings": 528,
+        "unique_skus": 528,
+        "total_sales": 73807.58,
+        "avg_sales": 139.79,
+        "median_sales": 144.06,
+        "avg_rating": 4.0,
+        "sales_share_pct": 6.14
+      },
+      {
+        "Outlet Identifier": "OUT049",
+        "listings": 930,
+        "unique_skus": 930,
+        "total_sales": 130476.86,
+        "avg_sales": 140.3,
+        "median_sales": 141.82,
+        "avg_rating": 3.99,
+        "sales_share_pct": 10.86
+      },
+      {
+        "Outlet Identifier": "OUT010",
+        "listings": 555,
+        "unique_skus": 555,
+        "total_sales": 78131.57,
+        "avg_sales": 140.78,
+        "median_sales": 143.91,
+        "avg_rating": 3.98,
+        "sales_share_pct": 6.5
+      },
+      {
+        "Outlet Identifier": "OUT017",
+        "listings": 926,
+        "unique_skus": 926,
+        "total_sales": 129103.96,
+        "avg_sales": 139.42,
+        "median_sales": 140.87,
+        "avg_rating": 3.98,
+        "sales_share_pct": 10.74
+      },
+      {
+        "Outlet Identifier": "OUT018",
+        "listings": 928,
+        "unique_skus": 928,
+        "total_sales": 131477.78,
+        "avg_sales": 141.68,
+        "median_sales": 140.57,
+        "avg_rating": 3.97,
+        "sales_share_pct": 10.94
+      },
+      {
+        "Outlet Identifier": "OUT045",
+        "listings": 929,
+        "unique_skus": 929,
+        "total_sales": 130942.78,
+        "avg_sales": 140.95,
+        "median_sales": 142.28,
+        "avg_rating": 3.96,
+        "sales_share_pct": 10.9
+      },
+      {
+        "Outlet Identifier": "OUT046",
+        "listings": 930,
+        "unique_skus": 930,
+        "total_sales": 132113.37,
+        "avg_sales": 142.06,
+        "median_sales": 143.65,
+        "avg_rating": 3.96,
+        "sales_share_pct": 10.99
+      },
+      {
+        "Outlet Identifier": "OUT013",
+        "listings": 932,
+        "unique_skus": 932,
+        "total_sales": 131809.02,
+        "avg_sales": 141.43,
+        "median_sales": 142.05,
+        "avg_rating": 3.95,
+        "sales_share_pct": 10.97
+      },
+      {
+        "Outlet Identifier": "OUT027",
+        "listings": 935,
+        "unique_skus": 935,
+        "total_sales": 130714.67,
+        "avg_sales": 139.8,
+        "median_sales": 143.72,
+        "avg_rating": 3.95,
+        "sales_share_pct": 10.88
+      },
+      {
+        "Outlet Identifier": "OUT035",
+        "listings": 930,
+        "unique_skus": 930,
+        "total_sales": 133103.91,
+        "avg_sales": 143.12,
+        "median_sales": 145.98,
+        "avg_rating": 3.94,
+        "sales_share_pct": 11.08
+      }
+    ],
+    "top_bottom_rated_products": [
+      {
+        "item": "NCR54",
+        "item_type": "Household",
+        "avg_rating": 4.58,
+        "ratings_n": 5
+      },
+      {
+        "item": "FDE20",
+        "item_type": "Fruits and Vegetables",
+        "avg_rating": 4.52,
+        "ratings_n": 5
+      },
+      {
+        "item": "FDG35",
+        "item_type": "Starchy Foods",
+        "avg_rating": 4.52,
+        "ratings_n": 5
+      },
+      {
+        "item": "DRJ13",
+        "item_type": "Soft Drinks",
+        "avg_rating": 4.52,
+        "ratings_n": 6
+      },
+      {
+        "item": "FDU58",
+        "item_type": "Snack Foods",
+        "avg_rating": 4.5,
+        "ratings_n": 5
+      },
+      {
+        "item": "FDS35",
+        "item_type": "Breads",
+        "avg_rating": 3.18,
+        "ratings_n": 6
+      },
+      {
+        "item": "FDG10",
+        "item_type": "Snack Foods",
+        "avg_rating": 3.08,
+        "ratings_n": 6
+      },
+      {
+        "item": "FDY45",
+        "item_type": "Snack Foods",
+        "avg_rating": 3.02,
+        "ratings_n": 6
+      },
+      {
+        "item": "FDE44",
+        "item_type": "Fruits and Vegetables",
+        "avg_rating": 2.98,
+        "ratings_n": 5
+      },
+      {
+        "item": "NCJ19",
+        "item_type": "Others",
+        "avg_rating": 2.9,
+        "ratings_n": 5
+      }
+    ]
+  },
+  "sales_drivers": {
+    "correlations": {
+      "pearson_vs_sales": {
+        "Item Visibility": -0.006,
+        "Item_Visibility_Raw": -0.0013,
+        "Item Weight": 0.026,
+        "Rating": 0.0113,
+        "Outlet_Age": 0.0007
+      },
+      "spearman_vs_sales": {
+        "Item Visibility": 0.0004,
+        "Item_Visibility_Raw": 0.0057,
+        "Item Weight": 0.0295,
+        "Rating": -0.0004,
+        "Outlet_Age": 0.0018
+      }
+    },
+    "visibility_bands": [
+      {
+        "band": "1",
+        "listings": 3734,
+        "avg_sales": 139.62,
+        "median_sales": 142.02
+      },
+      {
+        "band": "2",
+        "listings": 2710,
+        "avg_sales": 145.2,
+        "median_sales": 145.35
+      },
+      {
+        "band": "3",
+        "listings": 1935,
+        "avg_sales": 137.74,
+        "median_sales": 141.65
+      },
+      {
+        "band": "4",
+        "listings": 144,
+        "avg_sales": 140.93,
+        "median_sales": 145.84
+      }
+    ],
+    "rating_bands": [
+      {
+        "band": "1",
+        "listings": 144,
+        "avg_sales": 132.59,
+        "median_sales": 128.02
+      },
+      {
+        "band": "2",
+        "listings": 280,
+        "avg_sales": 142.53,
+        "median_sales": 144.53
+      },
+      {
+        "band": "3",
+        "listings": 1588,
+        "avg_sales": 140.5,
+        "median_sales": 141.4
+      },
+      {
+        "band": "4",
+        "listings": 6511,
+        "avg_sales": 141.23,
+        "median_sales": 143.34
+      }
+    ],
+    "outlet_type_decomposition": [
+      {
+        "Outlet Type": "Grocery Store",
+        "listings": 1083,
+        "unique_skus": 901,
+        "total_sales": 151939.15,
+        "avg_sales": 140.29,
+        "median_sales": 143.91,
+        "avg_rating": 3.99,
+        "sales_share_pct": 12.64,
+        "outlet_count": 2
+      },
+      {
+        "Outlet Type": "Supermarket Type1",
+        "listings": 5577,
+        "unique_skus": 1550,
+        "total_sales": 787549.89,
+        "avg_sales": 141.21,
+        "median_sales": 143.12,
+        "avg_rating": 3.96,
+        "sales_share_pct": 65.54,
+        "outlet_count": 6
+      },
+      {
+        "Outlet Type": "Supermarket Type2",
+        "listings": 928,
+        "unique_skus": 928,
+        "total_sales": 131477.78,
+        "avg_sales": 141.68,
+        "median_sales": 140.57,
+        "avg_rating": 3.97,
+        "sales_share_pct": 10.94,
+        "outlet_count": 1
+      },
+      {
+        "Outlet Type": "Supermarket Type3",
+        "listings": 935,
+        "unique_skus": 935,
+        "total_sales": 130714.67,
+        "avg_sales": 139.8,
+        "median_sales": 143.72,
+        "avg_rating": 3.95,
+        "sales_share_pct": 10.88,
+        "outlet_count": 1
+      }
+    ],
+    "takeaway": "Sales has near-zero Pearson correlation with visibility, weight, rating and outlet age (~0.0 to ~0.03): no single continuous driver explains sales. The gap is structural \u2014 outlet Type1/2/3 run ~926-935 listings vs ~528-555 in grocery stores, while avg sales per listing is nearly identical (~140-143), so breadth, not velocity, separates formats."
+  },
+  "benchmarks": {
+    "top_skus": [
+      {
+        "item": "FDU12",
+        "item_type": "Baking Goods",
+        "fat_strict": "Regular",
+        "outlet_coverage": 9,
+        "total_sales": 2371.01,
+        "avg_sales": 263.45,
+        "avg_rating": 4.14
+      },
+      {
+        "item": "FDT07",
+        "item_type": "Fruits and Vegetables",
+        "fat_strict": "Regular",
+        "outlet_coverage": 9,
+        "total_sales": 2306.9,
+        "avg_sales": 256.32,
+        "avg_rating": 4.0
+      },
+      {
+        "item": "NCQ06",
+        "item_type": "Household",
+        "fat_strict": "Non-Edible",
+        "outlet_coverage": 9,
+        "total_sales": 2294.71,
+        "avg_sales": 254.97,
+        "avg_rating": 4.12
+      },
+      {
+        "item": "FDL58",
+        "item_type": "Snack Foods",
+        "fat_strict": "Regular",
+        "outlet_coverage": 8,
+        "total_sales": 2111.65,
+        "avg_sales": 263.96,
+        "avg_rating": 3.86
+      },
+      {
+        "item": "NCB31",
+        "item_type": "Household",
+        "fat_strict": "Non-Edible",
+        "outlet_coverage": 8,
+        "total_sales": 2104.73,
+        "avg_sales": 263.09,
+        "avg_rating": 3.84
+      },
+      {
+        "item": "FDX31",
+        "item_type": "Fruits and Vegetables",
+        "fat_strict": "Regular",
+        "outlet_coverage": 9,
+        "total_sales": 2104.46,
+        "avg_sales": 233.83,
+        "avg_rating": 4.06
+      },
+      {
+        "item": "FDF05",
+        "item_type": "Frozen Foods",
+        "fat_strict": "Low Fat",
+        "outlet_coverage": 8,
+        "total_sales": 2103.13,
+        "avg_sales": 262.89,
+        "avg_rating": 3.9
+      },
+      {
+        "item": "FDR59",
+        "item_type": "Breads",
+        "fat_strict": "Regular",
+        "outlet_coverage": 8,
+        "total_sales": 2096.58,
+        "avg_sales": 262.07,
+        "avg_rating": 3.79
+      },
+      {
+        "item": "FDP28",
+        "item_type": "Frozen Foods",
+        "fat_strict": "Regular",
+        "outlet_coverage": 8,
+        "total_sales": 2087.85,
+        "avg_sales": 260.98,
+        "avg_rating": 4.21
+      },
+      {
+        "item": "FDA04",
+        "item_type": "Frozen Foods",
+        "fat_strict": "Regular",
+        "outlet_coverage": 8,
+        "total_sales": 2072.07,
+        "avg_sales": 259.01,
+        "avg_rating": 4.15
+      }
+    ],
+    "bottom_skus": [
+      {
+        "item": "NCC55",
+        "item_type": "Household",
+        "fat_strict": "Non-Edible",
+        "outlet_coverage": 2,
+        "total_sales": 72.87,
+        "avg_sales": 36.43,
+        "avg_rating": 4.0
+      },
+      {
+        "item": "FDF38",
+        "item_type": "Canned",
+        "fat_strict": "Regular",
+        "outlet_coverage": 2,
+        "total_sales": 80.23,
+        "avg_sales": 40.11,
+        "avg_rating": 4.0
+      },
+      {
+        "item": "FDN52",
+        "item_type": "Frozen Foods",
+        "fat_strict": "Regular",
+        "outlet_coverage": 1,
+        "total_sales": 86.92,
+        "avg_sales": 86.92,
+        "avg_rating": 4.2
+      },
+      {
+        "item": "FDE52",
+        "item_type": "Dairy",
+        "fat_strict": "Regular",
+        "outlet_coverage": 1,
+        "total_sales": 88.95,
+        "avg_sales": 88.95,
+        "avg_rating": 4.0
+      },
+      {
+        "item": "NCR42",
+        "item_type": "Household",
+        "fat_strict": "Non-Edible",
+        "outlet_coverage": 3,
+        "total_sales": 101.07,
+        "avg_sales": 33.69,
+        "avg_rating": 4.23
+      },
+      {
+        "item": "NCF55",
+        "item_type": "Household",
+        "fat_strict": "Non-Edible",
+        "outlet_coverage": 3,
+        "total_sales": 104.06,
+        "avg_sales": 34.69,
+        "avg_rating": 4.1
+      },
+      {
+        "item": "FDM38",
+        "item_type": "Canned",
+        "fat_strict": "Regular",
+        "outlet_coverage": 2,
+        "total_sales": 107.9,
+        "avg_sales": 53.95,
+        "avg_rating": 4.0
+      },
+      {
+        "item": "DRL59",
+        "item_type": "Hard Drinks",
+        "fat_strict": "Low Fat",
+        "outlet_coverage": 2,
+        "total_sales": 109.36,
+        "avg_sales": 54.68,
+        "avg_rating": 3.7
+      },
+      {
+        "item": "FDU09",
+        "item_type": "Snack Foods",
+        "fat_strict": "Regular",
+        "outlet_coverage": 2,
+        "total_sales": 109.49,
+        "avg_sales": 54.75,
+        "avg_rating": 4.15
+      },
+      {
+        "item": "DRF51",
+        "item_type": "Dairy",
+        "fat_strict": "Low Fat",
+        "outlet_coverage": 3,
+        "total_sales": 112.15,
+        "avg_sales": 37.38,
+        "avg_rating": 4.07
+      }
+    ],
+    "top_categories_by_total_sales": [
+      {
+        "Item Type": "Fruits and Vegetables",
+        "listings": 1232,
+        "unique_skus": 220,
+        "total_sales": 178124.08,
+        "avg_sales": 144.58,
+        "median_sales": 145.54,
+        "avg_rating": 3.96,
+        "sales_share_pct": 14.82
+      },
+      {
+        "Item Type": "Snack Foods",
+        "listings": 1200,
+        "unique_skus": 220,
+        "total_sales": 175433.92,
+        "avg_sales": 146.19,
+        "median_sales": 146.67,
+        "avg_rating": 3.95,
+        "sales_share_pct": 14.6
+      },
+      {
+        "Item Type": "Household",
+        "listings": 910,
+        "unique_skus": 170,
+        "total_sales": 135976.53,
+        "avg_sales": 149.42,
+        "median_sales": 153.32,
+        "avg_rating": 4.0,
+        "sales_share_pct": 11.32
+      },
+      {
+        "Item Type": "Frozen Foods",
+        "listings": 856,
+        "unique_skus": 155,
+        "total_sales": 118558.88,
+        "avg_sales": 138.5,
+        "median_sales": 128.65,
+        "avg_rating": 3.97,
+        "sales_share_pct": 9.87
+      },
+      {
+        "Item Type": "Dairy",
+        "listings": 682,
+        "unique_skus": 125,
+        "total_sales": 101276.46,
+        "avg_sales": 148.5,
+        "median_sales": 147.54,
+        "avg_rating": 3.97,
+        "sales_share_pct": 8.43
+      }
+    ],
+    "bottom_categories_by_total_sales": [
+      {
+        "Item Type": "Hard Drinks",
+        "listings": 214,
+        "unique_skus": 40,
+        "total_sales": 29334.68,
+        "avg_sales": 137.08,
+        "median_sales": 144.94,
+        "avg_rating": 3.91,
+        "sales_share_pct": 2.44
+      },
+      {
+        "Item Type": "Others",
+        "listings": 169,
+        "unique_skus": 30,
+        "total_sales": 22451.89,
+        "avg_sales": 132.85,
+        "median_sales": 130.93,
+        "avg_rating": 3.95,
+        "sales_share_pct": 1.87
+      },
+      {
+        "Item Type": "Starchy Foods",
+        "listings": 148,
+        "unique_skus": 30,
+        "total_sales": 21880.03,
+        "avg_sales": 147.84,
+        "median_sales": 166.93,
+        "avg_rating": 3.92,
+        "sales_share_pct": 1.82
+      },
+      {
+        "Item Type": "Breakfast",
+        "listings": 110,
+        "unique_skus": 20,
+        "total_sales": 15596.7,
+        "avg_sales": 141.79,
+        "median_sales": 155.36,
+        "avg_rating": 3.93,
+        "sales_share_pct": 1.3
+      },
+      {
+        "Item Type": "Seafood",
+        "listings": 64,
+        "unique_skus": 10,
+        "total_sales": 9077.87,
+        "avg_sales": 141.84,
+        "median_sales": 158.56,
+        "avg_rating": 3.96,
+        "sales_share_pct": 0.76
+      }
+    ],
+    "high_velocity_categories": [
+      {
+        "Item Type": "Household",
+        "listings": 910,
+        "unique_skus": 170,
+        "total_sales": 135976.53,
+        "avg_sales": 149.42,
+        "median_sales": 153.32,
+        "avg_rating": 4.0,
+        "sales_share_pct": 11.32
+      },
+      {
+        "Item Type": "Dairy",
+        "listings": 682,
+        "unique_skus": 125,
+        "total_sales": 101276.46,
+        "avg_sales": 148.5,
+        "median_sales": 147.54,
+        "avg_rating": 3.97,
+        "sales_share_pct": 8.43
+      },
+      {
+        "Item Type": "Starchy Foods",
+        "listings": 148,
+        "unique_skus": 30,
+        "total_sales": 21880.03,
+        "avg_sales": 147.84,
+        "median_sales": 166.93,
+        "avg_rating": 3.92,
+        "sales_share_pct": 1.82
+      },
+      {
+        "Item Type": "Snack Foods",
+        "listings": 1200,
+        "unique_skus": 220,
+        "total_sales": 175433.92,
+        "avg_sales": 146.19,
+        "median_sales": 146.67,
+        "avg_rating": 3.95,
+        "sales_share_pct": 14.6
+      }
+    ],
+    "supermarket1_vs_grocery_store": [
+      {
+        "Outlet Type": "Grocery Store",
+        "listings": 1083,
+        "unique_skus": 901,
+        "total_sales": 151939.15,
+        "avg_sales": 140.29,
+        "median_sales": 143.91,
+        "avg_rating": 3.99,
+        "sales_share_pct": 12.64
+      },
+      {
+        "Outlet Type": "Supermarket Type1",
+        "listings": 5577,
+        "unique_skus": 1550,
+        "total_sales": 787549.89,
+        "avg_sales": 141.21,
+        "median_sales": 143.12,
+        "avg_rating": 3.96,
+        "sales_share_pct": 65.54
+      }
+    ]
+  }
+}
