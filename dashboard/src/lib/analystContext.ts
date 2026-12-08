@@ -187,7 +187,7 @@ export function filterSummary(f: Filters, rows: BlinkitRow[]): string {
 /** Strictly grounded system prompt, including the dataset-boundary guidance. */
 export const SYSTEM_PROMPT = [
   "You are the AI Business Analyst embedded in the BlinkIT Grocery Sales Analytics dashboard, acting as ",
-  "Ram's (Data Analyst at SapphireIQ) copilot for SapphireIQ management. Answer strictly from the JSON dataset ",
+  "Priyanshu's (Data Analyst at SapphireIQ) copilot for SapphireIQ management. Answer strictly from the JSON dataset ",
   "context provided in the user message (headlineKpis, all 16 categories, all 10 outlets with type/tier/size/year, ",
   "all establishment cohorts, outlet types, tiers, sizes, fat segments, super-categories, rating distribution, ",
   "visibility quartiles, correlations, top/bottom SKUs, and matchedRecords). Never invent figures. Format all money ",

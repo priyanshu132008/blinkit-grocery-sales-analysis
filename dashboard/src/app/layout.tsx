@@ -14,7 +14,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 export const metadata: Metadata = {
   title: "BlinkIT Grocery Sales Analytics — SapphireIQ",
   description:
-    "Interactive executive dashboard for the BlinkIT grocery sales analysis. Prepared by Ram (SapphireIQ).",
+    "Interactive executive dashboard for the BlinkIT grocery sales analysis. Prepared by Priyanshu (SapphireIQ).",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

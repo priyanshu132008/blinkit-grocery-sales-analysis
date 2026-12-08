@@ -1,10 +1,19 @@
 "use client";
 
-import { Download, MessageCircleQuestion, SlidersHorizontal } from "lucide-react";
+import { Download, RotateCcw, MessageCircleQuestion, SlidersHorizontal } from "lucide-react";
 
-import { BlinkitRow, exportCsv } from "@/lib/blinkit";
+import { Filters, BlinkitRow, exportCsv } from "@/lib/blinkit";
 
 export type Option = { value: string; label: string };
+
+const SELECTS: { key: keyof Filters; label: string; options: Option[] }[] = [
+  { key: "otype", label: "Outlet Type", options: [] },
+  { key: "tier", label: "City Tier", options: [] },
+  { key: "size", label: "Outlet Size", options: [] },
+  { key: "type", label: "Item Type", options: [] },
+  { key: "fat", label: "Fat Content", options: [] },
+  { key: "year", label: "Est. Year", options: [] },
+];
 
 export function downloadCsv(rows: BlinkitRow[]): void {
   const blob = new Blob([exportCsv(rows)], { type: "text/csv;charset=utf-8" });
@@ -17,44 +26,41 @@ export function downloadCsv(rows: BlinkitRow[]): void {
 }
 
 export const VIEW_TITLES: Record<string, string> = {
-  "overview": "Executive Command Center",
-  "deep": "Deep Objectives & Audit",
+  "overview": "Overview & Trends",
+  "products": "Products & Categories",
+  "outlets": "Outlets & Geography",
+  "drivers": "Drivers & Data Audit",
 };
 
 export function HeaderBar({
   view,
   filters,
+  options,
   listingsShown,
   listingsTotal,
+  onFilter,
+  onReset,
   onExport,
   onAskAi,
 }: {
   view: string;
-  filters: { otype: string; tier: string; size: string; type: string; fat: string; year: string };
+  filters: Filters;
+  options: Record<keyof Filters, Option[]>;
   listingsShown: number;
   listingsTotal: number;
+  onFilter: (key: keyof Filters, value: string) => void;
+  onReset: () => void;
   onExport: () => void;
   onAskAi: () => void;
 }) {
-  const scoped = [
-    filters.otype && `Type: ${filters.otype}`,
-    filters.tier && `Tier: ${filters.tier}`,
-    filters.size && `Size: ${filters.size}`,
-    filters.type && `Category: ${filters.type}`,
-    filters.fat && `Fat: ${filters.fat}`,
-    filters.year && `Year: ${filters.year}`,
-  ].filter(Boolean) as string[];
-
   return (
+    // ONE sticky container: title bar + counter/actions + filter bar. Solid bg + border-b
+    // keep scrolled content from peeking between the bars.
     <div className="sticky top-0 z-30 border-b border-line bg-surface">
-      <div className="flex flex-wrap items-center gap-3 px-4 py-3 sm:px-6">
+      <div className="flex flex-wrap items-center gap-3 px-4 pt-3 pb-2 sm:px-6">
         <h1 className="mr-auto text-lg font-bold tracking-tight">{VIEW_TITLES[view] ?? "Dashboard"}</h1>
-        <span className="flex items-center gap-1.5 rounded-full bg-surfaceAlt px-2.5 py-1 text-xs text-muted">
-          <SlidersHorizontal size={12} />
-          {scoped.length ? scoped.join(" • ") : "All filters: All"}
-        </span>
         <span className="rounded-full bg-surfaceAlt px-2.5 py-1 text-xs text-muted">
-          {listingsShown.toLocaleString()} / {listingsTotal.toLocaleString()} listings
+          Showing {listingsShown.toLocaleString()} of {listingsTotal.toLocaleString()} listings
         </span>
         <button
           onClick={onExport}
@@ -63,11 +69,37 @@ export function HeaderBar({
           <Download size={14} /> Export CSV
         </button>
         <button
-          onClick={onAskAi}
-          className="flex items-center gap-1.5 rounded-lg bg-ink px-2.5 py-1.5 text-xs font-medium text-white hover:opacity-90"
+          onClick={onReset}
+          className="flex items-center gap-1.5 rounded-lg border border-line px-2.5 py-1.5 text-xs font-medium hover:bg-surfaceAlt"
         >
-          <MessageCircleQuestion size={14} className="text-yellow" /> Ask AI Analyst
+          <RotateCcw size={14} /> Reset Filters
         </button>
+        <button
+          onClick={onAskAi}
+          className="flex items-center gap-1.5 rounded-lg bg-ink px-2.5 py-1.5 text-xs font-medium text-yellowSoft hover:opacity-90"
+        >
+          <MessageCircleQuestion size={14} /> Ask AI Analyst
+        </button>
+      </div>
+      <div className="flex flex-wrap items-center gap-2 border-t border-line/60 px-4 py-2 sm:px-6">
+        <SlidersHorizontal size={14} className="text-muted" />
+        {SELECTS.map((s) => (
+          <label key={s.key} className="flex items-center gap-1.5 text-xs text-muted">
+            {s.label}
+            <select
+              className="max-w-44 rounded-md border border-line bg-surface px-2 py-1 text-xs text-ink"
+              value={filters[s.key]}
+              onChange={(e) => onFilter(s.key, e.target.value)}
+            >
+              <option value="">All</option>
+              {options[s.key].map((o) => (
+                <option key={o.value} value={o.value}>
+                  {o.label}
+                </option>
+              ))}
+            </select>
+          </label>
+        ))}
       </div>
     </div>
   );

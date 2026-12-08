@@ -1,133 +1,40 @@
 "use client";
 
-import { useState } from "react";
+import { AlertCircle } from "lucide-react";
 
-import { Dashboard, formatInr, formatLakh, Segment } from "@/lib/blinkit";
+import { Dashboard, formatLakh, Segment } from "@/lib/blinkit";
 
-import {
-  EstablishmentArea,
-  FatByTier,
-  FatDonut,
-  ItemTypeBars,
-  OutletTypeMetrics,
-  SizeDonut,
-  TierBars,
-} from "./charts";
+import { CohortChart, RatingDistChart, SuperCategoryCards } from "./charts";
 
-/* Executive Overview (default view): 2x2 KPI grid + establishment area chart on top,
-   three-column visual matrix below. Every figure is computed from the active slice. */
 export function OverviewView({ d }: { d: Dashboard }) {
-  const [includeNonEdible, setIncludeNonEdible] = useState(true);
-  const [showOutlets, setShowOutlets] = useState(false);
-
-  const kpis = [
-    {
-      label: "Total Sales",
-      value: formatLakh(d.kpis.total),
-      sub: `₹${formatInr(d.kpis.total)}`,
-      accent: true,
-    },
-    { label: "Avg Sales", value: `₹${d.kpis.avg.toFixed(2)}`, sub: "per listing" },
-    {
-      label: "No. of Items",
-      value: d.kpis.listings.toLocaleString(),
-      sub: `${d.kpis.skus.toLocaleString()} unique SKUs`,
-    },
-    {
-      label: "Avg Rating",
-      value: `${d.kpis.avgRating.toFixed(2)} ★`,
-      sub: `across ${d.kpis.outlets} outlets`,
-    },
-  ];
-
-  const fatCap = "Non-Edible rows stay in the underlying totals; the toggle only widens the donut slice set.";
-
+  const top = d.byType[0];
+  const niche = d.byType.filter((s) => s.avg >= 145).sort((a, b) => b.avg - a.avg)[0];
+  const low = d.byOutlet?.length ? d.byOutlet[d.byOutlet.length - 1] : null;
   return (
     <div className="space-y-4 p-4 pb-10 sm:p-6">
-      {/* Top section: KPI grid (left) + establishment trend (right) */}
+      <div className="rounded-xl border border-line bg-surfaceAlt p-4">
+        <div className="flex items-center gap-2 text-sm font-semibold">
+          <AlertCircle size={16} className="text-green" /> Executive Insights
+        </div>
+        <p className="mt-1.5 text-sm text-muted">
+          Total sales {formatLakh(d.kpis.total)} across {d.kpis.listings.toLocaleString()} listings and{" "}
+          {d.kpis.outlets} outlets. {top?.key} leads revenue at {formatLakh(top?.total ?? 0)}
+          {niche ? `; ${niche.key} has the fastest velocity at ₹${niche.avg.toFixed(2)} per listing.` : "."}{" "}
+          {low ? `Format breadth (not per-item velocity) separates formats — ${low.key} at ${formatLakh(low.total)} trails every supermarket.` : ""}
+        </p>
+      </div>
+
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-        <div className="grid grid-cols-2 grid-rows-2 gap-3">
-          {kpis.map((k) => (
-            <div
-              key={k.label}
-              className={`card p-4 ${
-                k.accent ? "border-line bg-gradient-to-br from-yellowSoft/70 via-white to-white" : ""
-              }`}
-            >
-              <div className="text-[10.5px] font-semibold uppercase tracking-wide text-muted">{k.label}</div>
-              <div className="mt-1.5 text-2xl font-bold tabular-nums leading-none">{k.value}</div>
-              <div className="mt-1.5 text-[11px] text-muted">{k.sub}</div>
-            </div>
-          ))}
-        </div>
-        <div className="card">
-          <h3 className="text-[11px] font-bold uppercase tracking-wide">Outlet Establishment</h3>
-          <p className="mb-1 text-[11px] text-muted">
-            Total sales by establishment cohort (2011&ndash;2022), computed live from the slice.
-          </p>
-          <EstablishmentArea d={d} />
-        </div>
+        <CohortChart d={d} />
+        <RatingDistChart d={d} />
       </div>
 
-      {/* Bottom section: 3-column executive visual matrix */}
-      <div className="grid grid-cols-1 gap-4 xl:grid-cols-3">
-        {/* Column 1: fat content */}
-        <div className="space-y-4">
-          <div className="card">
-            <h3 className="text-[11px] font-bold uppercase tracking-wide">Fat Content</h3>
-            <FatDonut d={d} edibleOnly={!includeNonEdible} />
-            <div className="mt-1 flex flex-wrap items-center justify-between gap-2">
-              <span className="text-[11px] text-muted">{fatCap}</span>
-              <button
-                onClick={() => setIncludeNonEdible((v) => !v)}
-                className="rounded-full border border-line px-2.5 py-1 text-[11px] font-medium hover:bg-surfaceAlt"
-              >
-                {includeNonEdible ? "Exclude" : "Include"} Non-Edible
-              </button>
-            </div>
-          </div>
-          <div className="card">
-            <h3 className="text-[11px] font-bold uppercase tracking-wide">Fat by Outlet Tier</h3>
-            <p className="mb-1 text-[11px] text-muted">Low Fat vs Regular across Tier 3 / Tier 2 / Tier 1.</p>
-            <FatByTier d={d} />
-          </div>
-        </div>
-
-        {/* Column 2: all 16 item categories */}
-        <div className="card">
-          <h3 className="text-[11px] font-bold uppercase tracking-wide">Item Type</h3>
-          <p className="mb-1 text-[11px] text-muted">
-            All 16 categories, sorted by total sales. Leader: {d.byType[0]?.key} (
-            {formatLakh(d.byType[0]?.total ?? 0)}).
-          </p>
-          <ItemTypeBars d={d} />
-        </div>
-
-        {/* Column 3: outlet size, location, type + leaderboard */}
-        <div className="space-y-4">
-          <div className="card">
-            <h3 className="text-[11px] font-bold uppercase tracking-wide">Outlet Size &amp; Location</h3>
-            <SizeDonut d={d} />
-            <hr className="my-2 border-line" />
-            <TierBars d={d} />
-          </div>
-          <div className="card">
-            <h3 className="text-[11px] font-bold uppercase tracking-wide">Outlet Type</h3>
-            <OutletTypeMetrics d={d} />
-            <button
-              onClick={() => setShowOutlets((v) => !v)}
-              className="mt-3 w-full rounded-lg border border-line px-2.5 py-1.5 text-[11px] font-medium hover:bg-surfaceAlt"
-            >
-              {showOutlets ? "Hide" : "Show"} All 10 Outlets Leaderboard
-            </button>
-            {showOutlets && (
-              <div className="mt-2">
-                <SegmentTable title="All 10 outlet stores (grouped by Outlet Identifier)" rows={d.byOutlet} firstCol="Outlet" />
-              </div>
-            )}
-          </div>
-        </div>
+      <div>
+        <h3 className="mb-2 text-sm font-semibold">Super-category breakdown (SKU prefix FD / NC / DR)</h3>
+        <SuperCategoryCards d={d} />
       </div>
+
+      <SegmentTable title="Establishment-year cohorts" rows={d.byYear} firstCol="Establishment year" />
     </div>
   );
 }
@@ -142,8 +49,8 @@ export function SegmentTable({
   firstCol: string;
 }) {
   return (
-    <div className="overflow-x-auto">
-      <h4 className="mb-1 text-xs font-semibold">{title}</h4>
+    <div className="card overflow-x-auto">
+      <h3 className="mb-1 text-sm font-semibold">{title}</h3>
       <table className="w-full min-w-[600px] text-left text-xs">
         <thead>
           <tr className="border-b border-line text-muted">

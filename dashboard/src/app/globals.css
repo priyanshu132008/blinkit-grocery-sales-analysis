@@ -26,6 +26,15 @@ body {
   font-feature-settings: "tnum";
 }
 
+.dark {
+  --ink: #ececef;
+  --muted: #9aa0aa;
+  --surface: #191b1f;
+  --surface-alt: #21242b;
+  --line: #30353d;
+  --accent: #54b226;
+}
+
 @layer utilities {
   .card {
     @apply rounded-xl border border-line bg-surface p-4 shadow-sm;

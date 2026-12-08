@@ -25,7 +25,7 @@ export function generateExecutivePdf(
   doc.setFont("helvetica", "bold").setFontSize(16).setTextColor(31);
   doc.text("BlinkIT Grocery Sales Analytics — Executive Report", M, 12);
   doc.setFont("helvetica", "normal").setFontSize(9).setTextColor(12, 131, 31);
-  doc.text("Prepared by Ram (SapphireIQ) | Generated from the active dashboard slice", M, 19);
+  doc.text("Prepared by Priyanshu (SapphireIQ) | Generated from the active dashboard slice", M, 19);
   y = 32;
   doc.setTextColor(0);
 

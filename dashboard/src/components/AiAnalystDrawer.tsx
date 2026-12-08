@@ -113,7 +113,7 @@ export function AiAnalystDrawer({
         <div ref={scrollRef} className="flex-1 space-y-3 overflow-y-auto px-4 py-3">
           {!messages.length && (
             <div className="rounded-xl border border-line bg-surfaceAlt p-3 text-sm text-muted">
-              <p className="font-medium text-ink">Ram&apos;s SapphireIQ copilot is ready.</p>
+              <p className="font-medium text-ink">Priyanshu&apos;s SapphireIQ copilot is ready.</p>
               <p className="mt-1 text-xs">Pick a preset prompt or ask anything about the active filtered slice.</p>
               <div className="mt-3 space-y-2">
                 {PRESETS.map((p) => (
