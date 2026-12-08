@@ -2,6 +2,8 @@
 
 **Python/Pandas analytics suite + a live Blinkit-branded Next.js dashboard with an NVIDIA NIM AI Business Analyst — one dataset, two tracks, every number reconciled.**
 
+![BlinkIT dashboard demo](docs/dashboard-demo.gif)
+
 🔗 **Live Dashboard:** [https://blinkit-grocery-sales-analysis-13.netlify.app/](https://blinkit-grocery-sales-analysis-13.netlify.app/) · 📓 **Notebook:** [notebooks/blinkit_grocery_sales_analysis.ipynb](notebooks/blinkit_grocery_sales_analysis.ipynb) · 📄 **PDF Report:** [reports/BlinkIT_Executive_Report.pdf](reports/BlinkIT_Executive_Report.pdf)
 
 ![Python](https://img.shields.io/badge/Python_3-Analytics-blue?logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas_•_NumPy-Data_Core-150458?logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-Executed_Notebook-F37626?logo=jupyter&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js_14--TypeScript-Dashboard-000000?logo=next.js&logoColor=white) ![NVIDIA](https://img.shields.io/badge/NVIDIA_NIM-AI_Analyst-76B900?logo=nvidia&logoColor=white) ![tests](https://img.shields.io/badge/pytest-34_passed-green) ![tests](https://img.shields.io/badge/vitest-28_passed-green) ![Netlify](https://img.shields.io/badge/Netlify-Live-00C7B7?logo=netlify&logoColor=white)
