@@ -43,7 +43,7 @@ Quantified recommendations (Task 4.4): expand supermarket assortment breadth, re
 
 ## ⚡ Track B — Blinkit-Branded AI Dashboard (`dashboard/`)
 
-Live at [rad-piroshki-60d98c.netlify.app](https://rad-piroshki-60d98c.netlify.app):
+Live at [blinkit-grocery-sales-analysis-13.netlify.app](https://blinkit-grocery-sales-analysis-13.netlify.app):
 
 - **Blinkit identity:** Yellow `#F8CB45` · Green `#0C831F`/`#54B226` · Charcoal `#1F1F1F`, official `blinkit` wordmark, Plus Jakarta Sans + Inter with tabular numerals, light/dark theme toggle.
 - **4 analytics views:** Overview & Trends (cohort + rating charts, super-category cards), Products & Categories, Outlets & Geography, Drivers & Data Audit.
