@@ -103,8 +103,7 @@ Every dashboard card, chart, and table computes these on the **active filtered s
 
 1. **Scale the assortment-breadth model of Supermarket Type1** — replicate its ~930-SKU shelf into the 2 Grocery Stores (OUT010, OUT019), prioritizing high-velocity categories (Household ₹149.42/listing, Dairy ₹148.50, Snack Foods ₹146.19); lifting one grocery store to supermarket breadth is worth ~₹55,000 per store on the observed economics.
 2. **Double down on Tier 2 velocity and Tier 3 volume** — Tier 2 (₹141.17/listing) is the efficiency benchmark to replicate in Tier 1's larger-format stores; Tier 3's 39.3% revenue share justifies first call on new-store expansion.
-3. **Run a digital shelf-visibility audit** — 526 SKUs (6.2%) were listed with zero visibility in the source capture; after correction, visibility still doesn't predict sales, so re-allocate shelf/e-com placement effort towards the proven drivers: category mix and format breadth.
-4. **Fix data-capture at the source** — Item Weight is missing for 100% of OUT027 and OUT019 records (1,463 rows); standardize intake at these two outlets so future analyses (pricing by weight, logistics) aren't built on 17% imputed data.
+3. **Fix data-capture and placement at the source** — 526 SKUs (6.2%) were listed with zero visibility in the source capture, and after correction visibility still doesn't predict sales, so re-allocate shelf/e-com placement effort towards the proven drivers (category mix and format breadth) while auditing the zero-visibility intake; standardize Item Weight intake at OUT027/OUT019 (100% of their rows were missing) so future analyses aren't built on 17% imputed data.
 
 ## 8. How to use the dashboard
 
