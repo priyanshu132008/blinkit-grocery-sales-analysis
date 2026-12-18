@@ -1,6 +1,6 @@
 # BlinkIT Grocery Sales Analysis Dashboard
 
-**Student:** Priyanshu Sawant | **Tool used:** Next.js (Interactive Web BI Dashboard), Python / Pandas & Jupyter, NVIDIA NIM AI Analyst
+**Student:** Priyanshu Sawant | **Tool used:** Next.js (Interactive Web BI Dashboard), Python / Pandas & Jupyter, NVIDIA NIM AI Analyst, Excel / openpyxl (Formula-Linked Companion Workbook)
 
 🔗 **Live Interactive Dashboard:** [https://blinkit-grocery-sales-analysis-13.netlify.app/](https://blinkit-grocery-sales-analysis-13.netlify.app/)
 
@@ -31,6 +31,7 @@ Every KPI on the dashboard is **dynamically calculated from the dataset** (never
 │   ├── dashboard-outlets.png                # Outlets & Geography view capture
 │   └── dashboard-drivers.png                # Drivers & Data Audit view capture
 └── dashboard/                               # Track B: Next.js + TS + Tailwind + NVIDIA NIM
+    └── BlinkIT_Grocery_Sales_Dashboard.xlsx # Formula-linked Excel companion workbook (Star Schema + DAX parity)
 ```
 
 ## 1. Project overview
@@ -111,6 +112,7 @@ Every dashboard card, chart, and table computes these on the **active filtered s
 - **Six live slicers (header):** Outlet Type · City Tier · Outlet Size · Item Type · Fat Content · Establishment Year — every KPI card, chart, table, and AI answer recomputes instantly on the filtered slice; "Showing X of 8,523 listings" confirms the active slice.
 - **AI Business Analyst (Ask AI Analyst, top right):** NVIDIA NIM (`nvidia/nemotron-3.5-super-vl-120b-a12b`) grounded on all 8,523 rows of the active slice — answers questions in ₹ on any category, outlet, tier, year, or SKU, with schema-boundary awareness.
 - **One-click exports:** **Export CSV** (the active filtered slice) and dashboard **PDF report** from the AI drawer; footer of every view reconciles the active slice's totals.
+- **Formula-linked Excel companion workbook — `dashboard/BlinkIT_Grocery_Sales_Dashboard.xlsx`:** mirrors the live dashboard in pure Excel — 6 data-validation slicers (same options as the web app), 7 KPI cards computed by `SUMIFS`/`COUNTIFS`/`AVERAGEIFS` on the 8,523-row `Data` tab (raw 12 columns + Excel-formula helper columns for fat standardization, SKU/type-mean weight & visibility imputation, and modal outlet size), 8 native charts, plus `Biomarkers_&_Cohorts` (cohort dose-response, tier × super-category matrices) and a `KPI_Formula_Audit` tab reconciling every KPI against `dashboard_aggregates.json` (Diff = 0.00). A `.pbix` is deliberately **not** provided — Power BI binary models cannot be safely built on macOS — so reviewers should open the `Star_Schema_&_DAX` tab for full Power BI parity: 4-table star schema (Fact 8,523 · Dim_Outlet 10 · Dim_Item 1,559 · Dim_Item_Type 16), single-direction 1:* relationships, Power Query M logic, and all 9 DAX measures with Excel equivalents. Rebuilt by `python -m src.build_excel_dashboard`.
 - **Data integrity guard:** outlets are always grouped strictly by `Outlet Identifier` with the modal size — never split across mixed size tags (OUT010/OUT017/OUT045).
 
 **Local setup (Python track):**
