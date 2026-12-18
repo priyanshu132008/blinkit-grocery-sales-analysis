@@ -130,12 +130,9 @@ npm test               # 28 tests · npm run build for production
 
 ## 9. Limitations
 
-- **Snapshot dataset** — 8,523 listing-level records with no transaction dates or timestamps; all trends are by establishment cohort (2011–2022), not by sales date.
-- **No margin, cost, or profit fields** — analysis is revenue/velocity-only; per-listing `Sales` are listed-value aggregates, not units sold.
-- **Ratings are synthetic-looking and concentrated** — 4.0 alone covers 3,339 of 8,523 ratings; treat the flat 3.97 mean as a broad sentiment baseline rather than a driver (confirmed by r ≈ +0.011).
-- **Item Visibility's business meaning is not documented** in the source; zero values (526) were imputed, and cleaned visibility shows no correlation with sales.
-- **No customer-level data** (no retention, baskets, or purchase frequency) — insights are listing/outlet-level only.
-- **17.17% of Item Weight is imputed** (SKU-mean fallback), all of it in two outlets — weight-based analysis carries that imputation.
+- **Snapshot dataset** — 8,523 listing-level records with no transaction dates or order timestamps; all trends are by establishment cohort (2011–2022), not by sales date.
+- **Revenue-only view** — no margin, cost, or profit fields, and per-listing `Sales` are listed-value aggregates, not units sold; there is also no customer-level data (retention, baskets, purchase frequency), so insights are listing/outlet-level only.
+- **Imputed fields** — 17.17% of Item Weight (all in OUT027 + OUT019) and 6.17% of Item Visibility were imputed, and cleaned visibility shows no correlation with sales; weight-based analysis carries that imputation.
 
 ---
 
