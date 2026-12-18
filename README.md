@@ -1,81 +1,126 @@
-# BlinkIT Grocery Sales Analysis — Python Analytics + AI Executive Dashboard
+# BlinkIT Grocery Sales Analysis Dashboard
 
-**Python/Pandas analytics suite + a live Blinkit-branded Next.js dashboard with an NVIDIA NIM AI Business Analyst — one dataset, two tracks, every number reconciled.**
+**Student:** Priyanshu Sawant | **Tool used:** Next.js (Interactive Web BI Dashboard), Python / Pandas & Jupyter, NVIDIA NIM AI Analyst
 
-![BlinkIT dashboard demo](docs/dashboard-demo.gif)
+🔗 **Live Interactive Dashboard:** [https://blinkit-grocery-sales-analysis-13.netlify.app/](https://blinkit-grocery-sales-analysis-13.netlify.app/)
 
-🔗 **Live Dashboard:** [https://blinkit-grocery-sales-analysis-13.netlify.app/](https://blinkit-grocery-sales-analysis-13.netlify.app/) · 📓 **Notebook:** [notebooks/blinkit_grocery_sales_analysis.ipynb](notebooks/blinkit_grocery_sales_analysis.ipynb) · 📄 **PDF Report:** [reports/BlinkIT_Executive_Report.pdf](reports/BlinkIT_Executive_Report.pdf)
+Every KPI on the dashboard is **dynamically calculated from the dataset** (never hardcoded), **reconciled by automated tests** (34 pytest + 28 vitest), and **cross-filters live** across all six slicers — every card, chart, table, and AI answer recomputes from the active slice. All values below reconcile exactly to the audited dataset: **₹ (Indian Rupees), reported in Lakhs (L)** — one currency unit throughout.
 
-![Python](https://img.shields.io/badge/Python_3-Analytics-blue?logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas_•_NumPy-Data_Core-150458?logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-Executed_Notebook-F37626?logo=jupyter&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js_14--TypeScript-Dashboard-000000?logo=next.js&logoColor=white) ![NVIDIA](https://img.shields.io/badge/NVIDIA_NIM-AI_Analyst-76B900?logo=nvidia&logoColor=white) ![tests](https://img.shields.io/badge/pytest-34_passed-green) ![tests](https://img.shields.io/badge/vitest-28_passed-green) ![Netlify](https://img.shields.io/badge/Netlify-Live-00C7B7?logo=netlify&logoColor=white)
+![Dashboard](screenshots/dashboard.png)
 
-Prepared for **Priyanshu (Data Analyst, SapphireIQ)** — evaluating BlinkIT grocery sales across **8,523 item–outlet records**, **1,559 unique SKUs**, **16 product categories**, and **10 outlets** in Tier 1–3 cities (Objectives 1–4, Tasks 1.1–4.4).
-
----
-
-## ✅ Verified KPIs (every dashboard figure is computed live — zero hardcoding)
-
-| Metric | Value |
-| --- | --- |
-| Total Sales | **₹12.02 L** (₹1,201,681.49) |
-| Avg Sales / Listing | **₹140.99** (median ₹143.01 · range ₹31.29–₹266.89) |
-| Listings / SKUs / Categories | 8,523 · 1,559 · 16 |
-| Store Network | 10 outlets · 4 outlet types · 3 tiers · est. 2011–2022 |
-| Avg Customer Rating | **3.97 / 5.0** (median 4.0) |
-| Top Categories | Fruits & Vegetables ₹1,78,124 + Snack Foods ₹1,75,434 = **29.4%** of revenue · Household fastest at ₹149.42/listing |
-| Outlet & Tier Leaders | Supermarket Type1 = **65.5%** (₹7,87,549) · Tier 3 tops volume (₹4,72,133) · Tier 2 tops velocity (₹141.17) · OUT035 top store (₹1,33,103) vs OUT019 (₹73,807) |
-| 🔑 Breadth vs. Velocity | Supermarkets avg **₹1,31,217/store** vs Grocery Stores ₹75,969 (₹55,248 gap) — driven by shelf breadth (~930 vs ~542 SKUs/store); per-SKU velocity (~₹140–142) is identical and uncorrelated ( \|r\| ≤ 0.026) with visibility, weight, rating, or store age |
-
-## 🧹 Data Reliability Audit (Objective 2)
-
-| Check | Before | After |
-| --- | --- | --- |
-| Missing Item Weight | 1,463 rows (17.2%), 100% in OUT027 + OUT019 | Imputed SKU mean → category mean; 0 nulls remain |
-| Duplicates | 0 exact · 0 (Item, Outlet) key pairs | 8,523 rows preserved |
-| Zero Visibility | 526 rows (6.2%) | SKU non-zero mean imputed; raw column preserved |
-| Fat Content | 5 raw variants (LF, reg, low fat…) | Standardized to Low Fat 64.6% / Regular 35.4% + Non-Edible (NC) tagging |
-
-## 🐍 Track A — Python · Jupyter · Matplotlib/Seaborn
-
-Executed notebook (Objectives 1–4), 300-DPI chart suite, and automated executive PDF:
-
-![Sales by category](reports/figures/01_sales_by_category.png)
-![Breadth vs velocity](reports/figures/08_breadth_vs_velocity_quadrant.png)
-
-Quantified recommendations (Task 4.4): expand supermarket assortment breadth, replicate Tier-2 velocity in Tier-1, standardize OUT027/OUT019 weight data capture, and prioritize high-velocity niches (Household, Dairy).
-
-## ⚡ Track B — Blinkit-Branded AI Dashboard (`dashboard/`)
-
-Live at [blinkit-grocery-sales-analysis-13.netlify.app](https://blinkit-grocery-sales-analysis-13.netlify.app):
-
-- **Blinkit identity:** Yellow `#F8CB45` · Green `#0C831F`/`#54B226` · Charcoal `#1F1F1F`, official `blinkit` wordmark, Plus Jakarta Sans + Inter with tabular numerals, light/dark theme toggle.
-- **4 analytics views:** Overview & Trends (cohort + rating charts, super-category cards), Products & Categories, Outlets & Geography, Drivers & Data Audit.
-- **6 live slicers** in the header: Outlet Type · City Tier · Outlet Size · Item Type · Fat Content · **Establishment Year** (new) — every KPI, chart, table, and AI answer recomputes instantly from the filtered slice.
-- **Interactive Blinkit-brand charts** (Recharts) with direct ₹ data labels and Indian digit grouping (`₹1,31,217.79` / `₹12.02 L`).
-- **AI Business Analyst (NVIDIA NIM — `nvidia/nemotron-3.5-super-vl-120b-a12b`):** question-aware entity matcher (SKU ids like `FDU12`, outlet ids, years, categories) over all **8,523 rows** → grounded `matchedRecords` in the prompt; answers any category/outlet/tier/year/SKU question in ₹, with schema-boundary awareness (clarifies there are no daily order dates, profit/COGS or return columns).
-- **One-click exports:** filtered-slice CSV + multi-page executive PDF (jsPDF) with the Blinkit yellow header band.
-- **Data integrity guard:** outlets always grouped by `Outlet Identifier` with modal size — never split by mixed size tags (OUT017/OUT045/OUT010).
-
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
-├── data/            raw xlsx + cleaned CSV (8,523 × 19 after enrichment)
-├── notebooks/       executed Jupyter notebook (Objectives 1–4)
-├── src/             data_cleaning · analytics · charts · report_pdf
-├── reports/         300-DPI PNG figures + BlinkIT_Executive_Report.pdf
-├── tests/           pytest suite (34 tests)
-└── dashboard/       Next.js 14 + TS + Tailwind + NVIDIA NIM (28 vitest tests)
+├── README.md                                # This submission document
+├── requirements.txt                         # Python dependencies (Track A)
+├── data/
+│   ├── raw/BlinkIT Grocery Data.xlsx        # Untouched raw dataset (8,523 rows × 12 cols)
+│   └── processed/blinkit_cleaned.csv        # Cleaned dataset + engineered fields (exported by src/)
+├── notebooks/
+│   └── blinkit_grocery_sales_analysis.ipynb # Executed Jupyter notebook (Objectives 1–4)
+├── src/                                     # data_cleaning · analytics · charts · report_pdf
+├── reports/
+│   ├── BlinkIT_Executive_Report.pdf         # Automated executive PDF report
+│   └── figures/                             # 8 × 300-DPI PNG charts
+├── tests/
+│   └── test_pipeline.py                     # Pytest suite (34 tests)
+├── screenshots/
+│   ├── dashboard.png                        # Full-page overview capture (primary)
+│   ├── dashboard.pdf                        # Full-page dashboard PDF capture
+│   ├── dashboard-products.png               # Products & Categories view capture
+│   ├── dashboard-outlets.png                # Outlets & Geography view capture
+│   └── dashboard-drivers.png                # Drivers & Data Audit view capture
+└── dashboard/                               # Track B: Next.js + TS + Tailwind + NVIDIA NIM
 ```
 
-## 🚀 Local Setup
+## 1. Project overview
 
-**Track A (Python)**
+BlinkIT (quick-commerce grocery) sells 1,559 unique stock-keeping units (SKUs) across 10 outlets of different formats (Supermarket Types 1–3, Grocery Store) in Tier 1–3 cities. Management needs to know which categories, outlet formats, and city tiers actually drive its ₹12.02 L revenue — and whether shelf breadth, shelf visibility, weight, or customer ratings move per-item sales. This analysis answers those questions for retail-management decision-makers: which formats to scale, which categories to expand, and where data-capture quality is failing.
+
+## 2. Dataset
+
+- **Raw file (untouched):** `data/raw/BlinkIT Grocery Data.xlsx` — sheet `BlinkIT Grocery Data`, **8,523 rows × 12 columns** (each row = one item–outlet listing record).
+- **Establishment-year span:** outlet establishment years **2011–2022** (no records for 2013, 2019, 2021).
+- **Columns (12):** `Item Fat Content`, `Item Identifier`, `Item Type`, `Outlet Establishment Year`, `Outlet Identifier`, `Outlet Location Type`, `Outlet Size`, `Outlet Type`, `Item Visibility`, `Item Weight`, `Sales`, `Rating`.
+- **Sales range:** ₹31.29 – ₹266.89 per listing (median ₹143.01).
+
+Every section of the brief is addressed live on the dashboard: KPI strip + establishment cohort trend (**Objective 1**), data-quality before/after audit (**Objective 2**), outlet-type / tier / category driver analysis (**Objective 3**), and quantified recommendations with correlation evidence (**Objective 4**).
+
+## 3. Data preparation
+
+All checks were computed programmatically in `src/data_cleaning.py`; every figure below is exact.
+
+| Check | Finding | Treatment |
+| --- | --- | --- |
+| Missing Item Weight | **1,463 rows (17.17%)** — 100% concentrated in OUT027 (935) + OUT019 (528) | Imputed via **SKU-level mean** (`Item Identifier`), fallback **Item Type mean**; 0 nulls remain |
+| Exact duplicate rows | **0** | None — 8,523 rows preserved |
+| Duplicate (Item, Outlet) key pairs | **0** | None |
+| Zero Item Visibility | **526 rows (6.17%)** (max real visibility = 0.3284) | Imputed via **SKU-level non-zero mean**, fallback category mean; raw values preserved in `Item_Visibility_Raw` for before/after comparison |
+| Item Fat Content labels | **5 raw variants** — `Low Fat`, `low fat`, `LF`, `Regular`, `reg` | Standardized to **Low Fat (5,517)** / Regular (3,006) |
+| Data types | Numeric (`Sales`, `Rating`, `Item Weight`, `Item Visibility`, `Outlet Establishment Year`) and categorical fields validated | Consistent dtypes across the pipeline |
+
+**Derived fields created:** `Item_Fat_Clean` (standardized), `Item_Fat_Clean_Strict` (Non-Edible for non-consumables), `Item_Super_Category` (from SKU prefix — Food 6,125 · Non-Consumable 1,599 · Drinks 799), `Item_Visibility_Raw` (audit trail), `Outlet_Age`. The original raw file in `data/raw/` was **never modified**; all outputs go to `data/processed/`.
+
+## 4. KPI definitions
+
+| KPI | Formula | Unit | Global reconciled value |
+| --- | --- | --- | --- |
+| Total Sales | `sum(Sales)` | ₹ (reported in L: value ÷ 100,000) | **₹12.02 L** (₹1,201,681.49) |
+| Average Sales per Item | `Total Sales ÷ number of listing records` | ₹ | **₹140.99** (median ₹143.01, range ₹31.29–₹266.89) |
+| Number of Items (listings) | row count of active slice | count | **8,523** |
+| Unique SKUs | `nunique(Item Identifier)` | count | **1,559** |
+| Categories | `nunique(Item Type)` | count | **16** |
+| Active Outlets | `nunique(Outlet Identifier)` | count | **10** |
+| Average Customer Rating | `mean(Rating)` | 1.0–5.0 scale | **3.97** (median 4.0) |
+| Segment Sales Share | `segment sum(Sales) ÷ Total Sales × 100` | % | Supermarket Type1 **65.5%** · Tier 3 **39.3%** · Low Fat **64.6%** |
+| Avg Sales in Segment | `segment sum(Sales) ÷ segment record count` | ₹ | e.g. Tier 2 ₹141.17 · Household ₹149.42 |
+| Store Breadth (listings/store) | `listings in format ÷ outlets in format` | listings | Supermarkets ~**930** · Grocery Stores ~**542** |
+| Revenue per Store | `format sum(Sales) ÷ outlets in format` | ₹ | Supermarkets **₹1,31,217.79** · Grocery Stores **₹75,969.58** (gap ₹55,248) |
+| Driver correlation | Pearson `r(Sales, driver)` | −1…+1 | Visibility −0.006 · Weight +0.026 · Rating +0.011 · Store age +0.001 |
+
+Every dashboard card, chart, and table computes these on the **active filtered slice**; with all slicers at "All", values reconcile exactly to the right-hand column.
+
+## 5. Dashboard preview
+
+![Dashboard](screenshots/dashboard.png)
+
+- **Live Interactive Dashboard:** [https://blinkit-grocery-sales-analysis-13.netlify.app/](https://blinkit-grocery-sales-analysis-13.netlify.app/)
+- **[Download Dashboard PDF](screenshots/dashboard.pdf)** — full-page capture of the Overview view.
+- **[Executive PDF Report (automated, Python)](reports/BlinkIT_Executive_Report.pdf)**
+- Secondary tab captures: [Products & Categories](screenshots/dashboard-products.png) · [Outlets & Geography](screenshots/dashboard-outlets.png) · [Drivers & Data Audit](screenshots/dashboard-drivers.png)
+- Animated demo: [docs/dashboard-demo.gif](docs/dashboard-demo.gif)
+
+## 6. Key findings
+
+1. **Supermarket Type1 is the revenue engine — 65.5% of all sales (₹7,87,549.89 from 5,577 listings across 6 outlets).** The other three formats each sit near ₹1.3 L. For BlinkIT's retail strategy, the format mix itself is the biggest lever: scaling the Type1 footprint directly scales revenue.
+2. **The format gap is shelf breadth, not sales quality — supermarkets stock ~930 listings/store (avg ₹1,31,217.79 per store) vs ~542 in Grocery Stores (₹75,969.58).** Per-listing velocity is virtually identical (₹141.21 vs ₹140.29). OUT019, a Grocery Store at ₹0.74 L, trails every supermarket despite comparable per-item performance. Assortment expansion, not marketing against low ratings, closes the ₹55,248 per-store gap.
+3. **Tier 3 leads volume (₹4,72,133.03, 39.3% share) but Tier 2 is the most efficient market (₹141.17 per listing, ₹3,93,150.65).** Tier 1 is the smallest market (₹3,36,397.81) with no velocity premium (₹140.87) — premium-city presence is not currently paying a premium.
+4. **Low Fat items drive 64.6% of revenue (₹7,76,319.69) vs Regular 35.4% (₹4,25,361.80),** with nearly identical per-listing averages (₹140.71 vs ₹141.50) — health-conscious share is a mix effect, not a pricing effect. Non-consumables (NC prefix) add 18.8% with the highest rating (3.99).
+5. **Fruits & Vegetables (₹1,78,124.08) and Snack Foods (₹1,75,433.92) are the top categories — together 29.4% of revenue;** Household has the highest velocity (₹149.42) and Seafood the smallest footprint (₹9,077.87). Customer rating is a near-flat 3.97 mean (76% of listings at 4.0+); rating (+0.011), shelf visibility (−0.006), weight and store age are all uncorrelated with sales (|r| ≤ 0.026) — assortment structure, not these factors, drives performance.
+
+## 7. Recommendations
+
+1. **Scale the assortment-breadth model of Supermarket Type1** — replicate its ~930-SKU shelf into the 2 Grocery Stores (OUT010, OUT019), prioritizing high-velocity categories (Household ₹149.42/listing, Dairy ₹148.50, Snack Foods ₹146.19); lifting one grocery store to supermarket breadth is worth ~₹55,000 per store on the observed economics.
+2. **Double down on Tier 2 velocity and Tier 3 volume** — Tier 2 (₹141.17/listing) is the efficiency benchmark to replicate in Tier 1's larger-format stores; Tier 3's 39.3% revenue share justifies first call on new-store expansion.
+3. **Run a digital shelf-visibility audit** — 526 SKUs (6.2%) were listed with zero visibility in the source capture; after correction, visibility still doesn't predict sales, so re-allocate shelf/e-com placement effort towards the proven drivers: category mix and format breadth.
+4. **Fix data-capture at the source** — Item Weight is missing for 100% of OUT027 and OUT019 records (1,463 rows); standardize intake at these two outlets so future analyses (pricing by weight, logistics) aren't built on 17% imputed data.
+
+## 8. How to use the dashboard
+
+- **Four analytics views (sidebar):** Overview & Trends — KPI strip, executive insights, establishment-cohort sales + rating distribution, super-category cards · Products & Categories — all 16 category bars, fat-segment split, searchable top-46 SKU leaderboard (of 1,559), category summary · Outlets & Geography — outlet leaderboard, outlet-type/tier/size breakdowns, breadth-vs-velocity quadrant · Drivers & Data Audit — before/after data-quality table, correlation cards, visibility-quartile readout.
+- **Six live slicers (header):** Outlet Type · City Tier · Outlet Size · Item Type · Fat Content · Establishment Year — every KPI card, chart, table, and AI answer recomputes instantly on the filtered slice; "Showing X of 8,523 listings" confirms the active slice.
+- **AI Business Analyst (Ask AI Analyst, top right):** NVIDIA NIM (`nvidia/nemotron-3.5-super-vl-120b-a12b`) grounded on all 8,523 rows of the active slice — answers questions in ₹ on any category, outlet, tier, year, or SKU, with schema-boundary awareness.
+- **One-click exports:** **Export CSV** (the active filtered slice) and dashboard **PDF report** from the AI drawer; footer of every view reconciles the active slice's totals.
+- **Data integrity guard:** outlets are always grouped strictly by `Outlet Identifier` with the modal size — never split across mixed size tags (OUT010/OUT017/OUT045).
+
+**Local setup (Python track):**
 ```bash
 pip install -r requirements.txt
 python -m src.data_cleaning && python -m src.analytics && python -m src.charts && python -m src.report_pdf
-pytest -v        # 34 tests
+pytest -v   # 34 tests
 ```
 
-**Track B (Dashboard)**
+**Local setup (Dashboard):**
 ```bash
 cd dashboard && npm install
 cp .env.example .env   # add NVIDIA_API_KEY
@@ -83,8 +128,15 @@ npm run dev            # http://localhost:3000
 npm test               # 28 tests · npm run build for production
 ```
 
-**Netlify (already live):** site `dashboard/` — build `npm run build`, publish `.next`, `@netlify/plugin-nextjs`, env vars `NVIDIA_API_KEY` + `NVIDIA_MODEL`.
+## 9. Limitations
+
+- **Snapshot dataset** — 8,523 listing-level records with no transaction dates or timestamps; all trends are by establishment cohort (2011–2022), not by sales date.
+- **No margin, cost, or profit fields** — analysis is revenue/velocity-only; per-listing `Sales` are listed-value aggregates, not units sold.
+- **Ratings are synthetic-looking and concentrated** — 4.0 alone covers 3,339 of 8,523 ratings; treat the flat 3.97 mean as a broad sentiment baseline rather than a driver (confirmed by r ≈ +0.011).
+- **Item Visibility's business meaning is not documented** in the source; zero values (526) were imputed, and cleaned visibility shows no correlation with sales.
+- **No customer-level data** (no retention, baskets, or purchase frequency) — insights are listing/outlet-level only.
+- **17.17% of Item Weight is imputed** (SKU-mean fallback), all of it in two outlets — weight-based analysis carries that imputation.
 
 ---
 
-*All KPIs reconcile to the verified ground truth: ₹1,201,681.49 · 8,523 records · 1,559 SKUs · 10 outlets · 3.97★.*
+*All figures reconcile to the verified ground truth: ₹1,201,681.49 total · 8,523 records · 1,559 SKUs · 16 categories · 10 outlets · 3.97★ — computed live by [src/analytics.py](src/analytics.py) and certified by the [pytest suite](tests/test_pipeline.py).*
