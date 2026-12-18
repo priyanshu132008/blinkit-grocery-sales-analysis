@@ -398,8 +398,8 @@ def build():
              series_colors=["0284C7"], num_fmt='"₹"0.00',
              x_title="City Tier", y_title="₹ per listing")
 
-    # ================= BIOMARKERS_&_COHORTS (BlinkIT analog: Cohorts & Drivers)
-    co = wb.create_sheet("Biomarkers_&_Cohorts")
+    # ================= OUTLETS_&_CATEGORIES (mirror of the web views)
+    co = wb.create_sheet("Outlets_&_Categories")
     co.sheet_view.showGridLines = False
     co.sheet_properties.tabColor = YELLOW
 
@@ -433,7 +433,7 @@ def build():
           ["Outlet Type", "Listings", "Total Sales", "Avg Sales / Listing", "Avg Rating", "Avg Visibility (cleaned)"],
           rows_a, [None, "#,##0", '"₹"#,##0.00', '"₹"0.00', "0.00", "0.0000"])
 
-    # B — dose-response analog: establishment-year cohorts
+    # B — establishment-year sales trend
     top_b = 12
     rows_b = []
     for i, y in enumerate(years):
@@ -444,11 +444,11 @@ def build():
             f_sum("K", ("Data!$D$2:$D$" + str(LAST), tag)),
             f_avg("K", ("Data!$D$2:$D$" + str(LAST), tag)),
         ])
-    table(co, top_b, "Establishment-Year cohorts — dose-response (live)",
+    table(co, top_b, "Establishment-Year Sales Trend (live)",
           ["Establishment Year", "Listings", "Total Sales", "Avg Sales / Listing"],
           rows_b, ["0", "#,##0", '"₹"#,##0.00', '"₹"0.00'])
     b = BarChart()
-    b.type, b.title, b.width, b.height = "col", "Total Sales ₹ by Establishment-Year Cohort", 14.5, 8
+    b.type, b.title, b.width, b.height = "col", "Total Sales ₹ by Establishment Year", 14.5, 8
     b.add_data(Reference(co, min_col=4, min_row=top_b + 1, max_row=top_b + 1 + len(years)),
                titles_from_data=True)
     b.set_categories(Reference(co, min_col=2, min_row=top_b + 2, max_row=top_b + 1 + len(years)))
@@ -459,7 +459,7 @@ def build():
     b.legend = None
     co.add_chart(b, "I12")
 
-    # C — cohort matrix analog: Tier × Super-Category share (highlight >20% of slice)
+    # C — Tier × Super-Category share (highlight >20% of slice)
     top_c = 26
     co.cell(row=top_c, column=2, value="City Tier × Super-Category — share of slice Total Sales (live; >20% highlighted)").font = Font(bold=True, size=11)
     for j, sc in enumerate(supers):
@@ -600,7 +600,7 @@ def build():
     for i, (m, jv, fx) in enumerate(audit_rows, 4):
         au.cell(row=i, column=1, value=m).font = Font(bold=True, size=10)
         au.cell(row=i, column=2, value=jv).number_format = "#,##0.00"
-        au.cell(row=i, column=3, value=fx if fx.startswith("=") else f'JSON-baseline note: {fx}')
+        au.cell(row=i, column=3, value=("\'" + fx) if fx.startswith("=") else f'JSON-baseline note: {fx}')
         au.cell(row=i, column=4, value=(fx if fx.startswith("=") else None)).number_format = "#,##0.00"
         if fx.startswith("="):
             au.cell(row=i, column=5, value=f"=ABS(B{i}-D{i})").number_format = "0.00"
